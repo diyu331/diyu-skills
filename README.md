@@ -67,11 +67,22 @@ Skill 文件是纯 Markdown 格式，可以直接用任意文本编辑器打开�
 
 ---
 
+## 效果预览
+
+### word-doc-generator
+
+![word-doc-generator 效果图](wdg效果图.png)
+
+> word-doc-generator 生成的文档示例 — 三线表、宋体正文、章节目录结构。
+
+---
+
 ## 目录结构
 
 ```
 diyu-skills/
 ├── README.md
+├── wdg效果图.png              # word-doc-generator 效果图
 ├── qu-ai/
 │   └── SKILL.md              # Vue + SpringBoot 去 AI 痕迹编码规范
 └── word-doc-generator/
